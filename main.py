@@ -1,4 +1,2 @@
-def hello():
-    print('Hello There!')
-
-hello()
+from fastapi import FastAPI
+from open
