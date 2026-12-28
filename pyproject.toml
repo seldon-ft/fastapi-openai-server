@@ -10,6 +10,7 @@ requires-python = ">=3.14"
 dependencies = [
     "fastapi[standard]>=0.169.1",
     "openai>=3.76.1",
+    "python-dotenv>=1.2.5",
     "uvicorn>=0.58.0",
 ]
 
