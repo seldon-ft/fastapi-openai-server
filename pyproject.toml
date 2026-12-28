@@ -7,7 +7,9 @@ authors = [
     { name = "flohms18", email = "trouilletflorent@outlook.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.169.1",
+]
 
 [project.scripts]
 fastapi-openai-server = "fastapi_openai_server:main"
